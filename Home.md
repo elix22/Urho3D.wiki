@@ -17,4 +17,7 @@ This Wiki describes how to compile Urho3D with Angle Vulkan/MoltenVK support ena
 > cmake_xcode-gl.sh - will create an Mac Xcode project using the default OpenGL-ES backend
 
 
+All the scripts will generate Xcode projects configured as debug builds with Metal API validation enabled.
+
+
 
