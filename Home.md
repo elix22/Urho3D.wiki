@@ -1,5 +1,8 @@
 This Wiki describes how to compile Urho3D with Angle Vulkan/MoltenVK support enabled.
 
+## Getting the source code 
+git clone  -b angle-vulkan https://github.com/elix22/Urho3D.git
+
 # Windows
 ## Preliminary requirements 
 1. Windows 10
