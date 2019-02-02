@@ -1,5 +1,24 @@
 This Wiki describes how to compile Urho3D with Angle Vulkan/MoltenVK support enabled.
 
+# Windows
+## Preliminary requirements 
+1. Windows 10
+2. Visual Studio 2017 
+3. CMake version 3.10.2 (might work with other version but have 't been verified)
+4. Vulkan Run Time Libraries installed on your PC
+
+
+## How to compile
+### There are 2 ready made scripts that will create for you the Visual Studio projects 
+cmake_vs2017_vulkan.bat - will create an Visual Studio project using the new Vulkan backend
+
+cmake_vs2017_gl.bat - will create an Visual Studio project using the default legacy OpenGL  backend
+
+cmake-gui can also be used , URHO3D_ANGLE_VULKAN should be checked in order to enable the Vulkan backend.
+# 
+
+
+# MAC
 ## Preliminary requirements  
 1. Mac OS minimal version 10.13.6 (High Sierra)
 2. Xcode minimal version 10.1
