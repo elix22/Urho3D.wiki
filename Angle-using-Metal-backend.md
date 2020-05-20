@@ -8,5 +8,5 @@ The Metal backend is part of the Master branch .
 **script/cmake_ios_metal.sh**
 > For example  ./script/cmake_ios_metal.sh build-ios-metal
 
-In addition you can anable the Metal backend in your own cmake scripts  by using the build option 
-`-DURHO3D_ANGLE_METAL=1`
+In addition you can anable the Metal backend in your own cmake scripts  
+By using the build option  `-DURHO3D_ANGLE_METAL=1`
